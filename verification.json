@@ -1,0 +1,117 @@
+{
+  "solid_geometry": {
+    "metal_pins_to_leaf_bores_mm3": 0.0,
+    "metal_pins_to_side_rings_mm3": 0.0,
+    "parked_flap_pair_mm3": 0.0,
+    "rotor_to_stationary_cassette_mm3": 0.0,
+    "stationary_mount_to_side_brackets_mm3": 0.0,
+    "parked_flap_to_chassis_mm3": 0.0,
+    "slide_shoe_to_rails_mm3": 0.0,
+    "cassette_extraction_to_shell_mm3": 0.0,
+    "cables_to_rotating_parts_mm3": 0.0,
+    "cable_to_solid_obstacles_mm3": [],
+    "max_checked_blade_radial_extent_mm": 79.5018,
+    "pin_diameter_mm": 2,
+    "pocket_diameter_mm": 2.36,
+    "extraction_sample_spacing_mm": 3,
+    "empty_rotor_angle_sample_spacing_deg": 3
+  },
+  "packages": [
+    {
+      "file": "01_Line2_assembled.3mf",
+      "flaps": 160,
+      "parts": 268,
+      "size_mm": [
+        242.0,
+        149.6,
+        168.0
+      ]
+    },
+    {
+      "file": "02_Line2_service_open.3mf",
+      "flaps": 160,
+      "parts": 266,
+      "size_mm": [
+        242.0,
+        149.6,
+        168.0
+      ]
+    },
+    {
+      "file": "03_Line2_drum_cassette.3mf",
+      "flaps": 40,
+      "parts": 60,
+      "size_mm": [
+        58.96,
+        123.12,
+        163.1
+      ]
+    }
+  ],
+  "dynamics": [
+    {
+      "mode": "continuous_revolution",
+      "command_speed_deg_s": 68,
+      "leaf_mass_g": 2.3586,
+      "command_degrees": 360,
+      "actual_degrees_from_home": 359.6519,
+      "detected_flips": 40,
+      "unique_flaps_flipped": 40,
+      "closed_shell_contact_samples": {},
+      "max_tracking_error_deg": 1.0481,
+      "max_indexed_stop_error_deg": null,
+      "indexed_visible_pair_mismatches": null,
+      "torque_limit_time_s": 0.0,
+      "assumed_motor_limit_mNm": 25,
+      "friction": 0.18
+    },
+    {
+      "mode": "forty_indexed_stops",
+      "command_speed_deg_s": 68,
+      "leaf_mass_g": 2.3586,
+      "command_degrees": 360,
+      "actual_degrees_from_home": 359.6382,
+      "detected_flips": 40,
+      "unique_flaps_flipped": 40,
+      "closed_shell_contact_samples": {},
+      "max_tracking_error_deg": 1.0689,
+      "max_indexed_stop_error_deg": 0.4296,
+      "indexed_visible_pair_mismatches": [],
+      "torque_limit_time_s": 0.0,
+      "assumed_motor_limit_mNm": 25,
+      "friction": 0.18
+    },
+    {
+      "mode": "continuous_revolution",
+      "command_speed_deg_s": 68,
+      "leaf_mass_g": 2.3586,
+      "command_degrees": 360,
+      "actual_degrees_from_home": 359.6522,
+      "detected_flips": 40,
+      "unique_flaps_flipped": 40,
+      "closed_shell_contact_samples": {},
+      "max_tracking_error_deg": 1.0474,
+      "max_indexed_stop_error_deg": null,
+      "indexed_visible_pair_mismatches": null,
+      "torque_limit_time_s": 0.0,
+      "assumed_motor_limit_mNm": 25,
+      "friction": 0.3
+    },
+    {
+      "mode": "continuous_revolution",
+      "command_speed_deg_s": 68,
+      "leaf_mass_g": 2.3586,
+      "command_degrees": 360,
+      "actual_degrees_from_home": 359.6527,
+      "detected_flips": 40,
+      "unique_flaps_flipped": 40,
+      "closed_shell_contact_samples": {},
+      "max_tracking_error_deg": 1.0479,
+      "max_indexed_stop_error_deg": null,
+      "indexed_visible_pair_mismatches": null,
+      "torque_limit_time_s": 0.0,
+      "assumed_motor_limit_mNm": 20,
+      "friction": 0.18
+    }
+  ]
+}
