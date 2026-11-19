@@ -1,5 +1,11 @@
 # 서울 2호선 플랩 행선기
 
+## v0.10 단일 드럼 출력 시험
+
+[출력용 ZIP과 X2D 두 판 다운로드](../../releases/tag/v0.10.0-print-test) · [조립 렌더](../../releases/download/v0.10.0-print-test/compact_preview.png) · [검증 데이터](../../releases/download/v0.10.0-print-test/v10_print_verification.json)
+
+일체형 축 플랩 40장, 사각 관통홀 3개, 구조 부품 6개, 28BYJ-48 직결 구성입니다. 아래의 4열 조립 모델은 금속 핀을 사용한 기존 버전입니다.
+
 흰 플랩과 검은 글자를 쓰는 4열 기계식 행선기다. Ø84 mm 드럼 4개에 40장씩 들어가며, 본체 크기는 **242 × 149.6 × 168 mm**다. 조립 모델의 표시 자세는 **상왕십리**다.
 
 ![4열 플랩 행선기 조립 렌더](cad_front.png)
