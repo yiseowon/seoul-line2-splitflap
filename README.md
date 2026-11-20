@@ -1,5 +1,20 @@
 # 서울 2호선 플랩 행선기
 
+## 최신 v0.10.1 도브테일 출력판
+
+[릴리스와 전체 파일](../../releases/tag/v0.10.1-dovetail) · [Bambu Studio 출력 ZIP](../../releases/download/v0.10.1-dovetail/v10_X2D_dovetail_print_test_kit.zip) · [X2D USB 직접 출력 ZIP](../../releases/download/v0.10.1-dovetail/v10_X2D_dovetail_USB_print.zip)
+
+단일 드럼의 모터 지지대를 도브테일로 변경했습니다. Ø84 mm 드럼에 테이퍼 축 플랩 40장이 들어갑니다. 끼움 시험판으로 축 홈을 고른 뒤 3.20, 3.35, 3.50 mm 중 한 판을 출력합니다. [조립 CAD](../../releases/download/v0.10.1-dovetail/dovetail_assembly.3mf) · [도브테일 상세](../../releases/download/v0.10.1-dovetail/dovetail_detail.png) · [검증 결과](../../releases/download/v0.10.1-dovetail/dovetail_verification.json) · [재생성 소스](../../releases/download/v0.10.1-dovetail/v10_dovetail_source.zip)
+
+### 시뮬레이션 영상
+
+- [4열 짧은 시연 · 14초](../../releases/download/v0.10.1-dovetail/01_line2_simulation_preview.mp4)
+- [서울 2호선 본선·지선 전체 · 3분 3초](../../releases/download/v0.10.1-dovetail/02_line2_full_route_simulation.mp4)
+- [단일 드럼 40장 물리 시뮬레이션 · 20초](../../releases/download/v0.10.1-dovetail/03_single_drum_physics_simulation.mp4)
+- [51개 역의 제어 목표 자세 · 1분 1초](../../releases/download/v0.10.1-dovetail/04_51_station_controller_targets.mp4)
+
+영상은 CAD와 시뮬레이션입니다. 최신 테이퍼 플랩의 단일 드럼 계산에서 연속 회전과 9° 단위 정지 모두 40장 전환을 확인했습니다. 실제 출력품의 내구성과 4열 실물 구동은 검증 전입니다.
+
 ## v0.10 단일 드럼 출력 시험
 
 [출력용 ZIP과 X2D 두 판 다운로드](../../releases/tag/v0.10.0-print-test) · [조립 렌더](../../releases/download/v0.10.0-print-test/compact_preview.png) · [검증 데이터](../../releases/download/v0.10.0-print-test/v10_print_verification.json)
